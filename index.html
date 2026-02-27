@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- ============================
+       META TAGS & SEO
+       ============================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ALTERE: Título do site para SEO -->
+  <title>Infinity Tech e Software | Soluções em IA, Automação e Sistemas</title>
+  <!-- ALTERE: Descrição para SEO -->
+  <meta name="description"
+    content="Infinity Tech e Software — Software house especializada em Inteligência Artificial, automação de processos e desenvolvimento de sistemas personalizados. Transformamos negócios com tecnologia.">
+  <meta name="keywords"
+    content="software house, inteligência artificial, automação, desenvolvimento de sistemas, IA, bots, API, tecnologia">
+  <meta name="author" content="Infinity Tech e Software">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Infinity Tech e Software | Soluções em IA e Automação">
+  <meta property="og:description"
+    content="Transformamos negócios com Inteligência Artificial, automação inteligente e sistemas personalizados.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infinityts.com.br">
+  <!-- ALTERE: URL da imagem OG -->
+  <meta property="og:image" content="https://infinityts.com.br/assets/img/og-image.png">
+
+  <!-- ALTERE: Favicon (substitua pelo seu favicon) -->
+  <link rel="icon" type="image/png" href="Logo2.PNG">
+  <link rel="apple-touch-icon" href="Logo2.PNG">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: {
+              900: '#0a0a0f',
+              800: '#111118',
+              700: '#16161f',
+              600: '#1e1e2a',
+            },
+            accent: {
+              purple: '#8b5cf6',
+              blue: '#3b82f6',
+              cyan: '#06b6d4',
+            }
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+
+<body class="font-inter antialiased">
+
+  <!-- ============================
+       NAVBAR — Menu de Navegação Fixo
+       ============================ -->
+  <nav id="navbar" class="navbar fixed top-0 left-0 w-full z-50 px-4 lg:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <img src="Logo2.PNG" alt="Infinity Tech Logo"
+          class="h-12 w-auto transition-transform duration-300 group-hover:scale-105">
+        <div class="hidden sm:block">
+          <span class="text-lg font-bold text-white leading-none">Infinity</span>
+          <span class="block text-xs text-slate-400 font-medium tracking-wider">TECH & SOFTWARE</span>
+        </div>
+      </a>
+
+      <!-- Links Desktop -->
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="#home" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Home</a>
+        <a href="#servicos"
+          class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Serviços</a>
+        <a href="#portfolio"
+          class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Portfólio</a>
+        <a href="#sobre"
+          class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Sobre</a>
+        <a href="#contato"
+          class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Contato</a>
+        <!-- ALTERE: Link do botão de orçamento -->
+        <a href="#contato" class="btn-primary px-6 py-2.5 rounded-xl text-sm font-semibold text-white no-underline">
+          Solicitar Orçamento
+        </a>
+      </div>
+
+      <!-- Hamburger (Mobile) -->
+      <div id="hamburger" class="hamburger lg:hidden">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Menu Mobile (Sidebar) -->
+  <div id="mobile-menu-overlay" class="mobile-menu-overlay"></div>
+  <div id="mobile-menu" class="mobile-menu">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#servicos" class="mobile-nav-link">Serviços</a>
+    <a href="#portfolio" class="mobile-nav-link">Portfólio</a>
+    <a href="#sobre" class="mobile-nav-link">Sobre</a>
+    <a href="#contato" class="mobile-nav-link">Contato</a>
+    <a href="#contato"
+      class="btn-primary inline-block mt-6 px-6 py-3 rounded-xl text-sm font-semibold text-white text-center no-underline">
+      Solicitar Orçamento
+    </a>
+  </div>
+
+  <!-- ============================
+       HERO SECTION — Seção Principal
+       ============================ -->
+  <section id="home" class="hero-section">
+    <!-- Background decorativo -->
+    <div class="hero-bg-grid"></div>
+    <div class="hero-gradient-orb orb-1"></div>
+    <div class="hero-gradient-orb orb-2"></div>
+    <div class="hero-gradient-orb orb-3"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Coluna de texto -->
+        <div>
+          <div class="section-tag animate-on-scroll">
+            <span class="tag-dot"></span>
+            Software House
+          </div>
+
+          <h1 class="hero-title text-4xl md:text-5xl lg:text-6xl mb-6 animate-on-scroll delay-100">
+            Soluções inteligentes em
+            <span class="gradient-text">IA e Automação</span>
+          </h1>
+
+          <p class="text-lg text-slate-400 mb-3 animate-on-scroll delay-200 max-w-xl">
+            Transformamos negócios com tecnologia de ponta. Desenvolvemos sistemas personalizados, bots inteligentes e
+            automações que impulsionam a eficiência da sua empresa.
+          </p>
+
+          <!-- Typing Effect -->
+          <div class="flex items-center gap-2 mb-8 animate-on-scroll delay-300">
+            <span class="text-slate-500 font-mono text-sm">Especialistas em:</span>
+            <span id="typing-text" class="gradient-text font-mono text-sm font-semibold"></span>
+            <span class="w-0.5 h-5 bg-accent-purple animate-pulse"></span>
+          </div>
+
+          <div class="flex flex-wrap gap-4 animate-on-scroll delay-400">
+            <a href="#contato"
+              class="btn-primary px-8 py-3.5 rounded-xl text-sm font-semibold text-white no-underline inline-flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              Fale Conosco
+            </a>
+            <a href="#servicos"
+              class="btn-secondary px-8 py-3.5 rounded-xl text-sm font-semibold text-slate-300 no-underline inline-flex items-center gap-2">
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              Nossos Serviços
+            </a>
+          </div>
+
+          <!-- Mini badges -->
+          <div class="flex items-center gap-6 mt-10 animate-on-scroll delay-500">
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-green-400"></div>
+              <span class="text-xs text-slate-500">Disponível para projetos</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-accent-purple"></i>
+              <span class="text-xs text-slate-500">ISO 27001</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna visual / Logo -->
+        <div class="hidden lg:flex justify-center items-center animate-on-scroll delay-300 from-right">
+          <div class="relative">
+            <div
+              class="absolute -inset-8 bg-gradient-to-r from-accent-purple/20 via-accent-blue/10 to-accent-cyan/20 rounded-full blur-3xl">
+            </div>
+            <img src="Logo2.PNG" alt="Infinity Tech" class="relative w-80 h-80 object-contain drop-shadow-2xl"
+              style="animation: float 6s ease-in-out infinite;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ============================
+       SERVIÇOS — Seção de Serviços
+       ============================ -->
+  <section id="servicos" class="py-24 relative">
+    <div class="dot-pattern"></div>
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+      <!-- Cabeçalho da Seção -->
+      <div class="text-center mb-16">
+        <div class="section-tag mx-auto animate-on-scroll">
+          <span class="tag-dot"></span>
+          O que fazemos
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 animate-on-scroll delay-100">
+          Nossos <span class="gradient-text">Serviços</span>
+        </h2>
+        <p class="text-slate-400 max-w-2xl mx-auto animate-on-scroll delay-200">
+          Oferecemos soluções tecnológicas completas para transformar e escalar o seu negócio com eficiência e inovação.
+        </p>
+      </div>
+
+      <!-- Grid de Serviços -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Serviço 1: Automação de Processos -->
+        <div class="service-card animate-on-scroll delay-100">
+          <div class="service-icon">
+            <i data-lucide="cpu" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Automação de Processos</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Automatizamos tarefas repetitivas e fluxos de trabalho para aumentar a produtividade e reduzir erros
+            operacionais.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="portfolio-tag">RPA</span>
+            <span class="portfolio-tag">Workflows</span>
+          </div>
+        </div>
+
+        <!-- Serviço 2: Desenvolvimento de Sistemas Web -->
+        <div class="service-card animate-on-scroll delay-200">
+          <div class="service-icon">
+            <i data-lucide="code-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Sistemas Web</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Desenvolvemos aplicações web robustas e escaláveis sob medida, com interfaces modernas e performance
+            otimizada.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="portfolio-tag">SaaS</span>
+            <span class="portfolio-tag">Full Stack</span>
+          </div>
+        </div>
+
+        <!-- Serviço 3: Integrações e APIs -->
+        <div class="service-card animate-on-scroll delay-300">
+          <div class="service-icon">
+            <i data-lucide="plug" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Integrações e APIs</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Conectamos seus sistemas com APIs inteligentes e integrações customizadas para uma operação unificada e
+            eficiente.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="portfolio-tag">REST</span>
+            <span class="portfolio-tag">Webhooks</span>
+          </div>
+        </div>
+
+        <!-- Serviço 4: Bots e Agentes de IA -->
+        <div class="service-card animate-on-scroll delay-400">
+          <div class="service-icon">
+            <i data-lucide="bot" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Bots e Agentes de IA</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Criamos chatbots e agentes de IA avançados que automatizam o atendimento, qualificam leads e otimizam
+            processos.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="portfolio-tag">ChatGPT</span>
+            <span class="portfolio-tag">NLP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ============================
+       PORTFÓLIO — Projetos Realizados
+       ============================ -->
+  <section id="portfolio" class="py-24 bg-dark-800 relative">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+      <!-- Cabeçalho -->
+      <div class="text-center mb-16">
+        <div class="section-tag mx-auto animate-on-scroll">
+          <span class="tag-dot"></span>
+          Projetos
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 animate-on-scroll delay-100">
+          Nosso <span class="gradient-text">Portfólio</span>
+        </h2>
+        <p class="text-slate-400 max-w-2xl mx-auto animate-on-scroll delay-200">
+          Conheça alguns dos projetos que desenvolvemos para clientes de diversos setores.
+        </p>
+      </div>
+
+      <!-- Grid de Portfólio -->
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Projeto 1: Dashboard SaaS -->
+        <div class="portfolio-card animate-on-scroll delay-100">
+          <div class="relative overflow-hidden">
+            <!-- ALTERE: Imagem do projeto -->
+            <img src="assets/img/portfolio-saas.png" alt="Dashboard SaaS de Gestão Empresarial">
+            <div class="portfolio-overlay"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="portfolio-tag">SaaS</span>
+              <span class="portfolio-tag">React</span>
+              <span class="portfolio-tag">Node.js</span>
+            </div>
+            <!-- ALTERE: Título e descrição do projeto -->
+            <h3 class="text-xl font-bold mb-2">GestãoPro — Dashboard SaaS</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Plataforma completa de gestão empresarial com dashboards em tempo real, controle financeiro, gestão de
+              equipes e relatórios inteligentes com IA.
+            </p>
+          </div>
+        </div>
+
+        <!-- Projeto 2: Bot de Atendimento IA -->
+        <div class="portfolio-card animate-on-scroll delay-200">
+          <div class="relative overflow-hidden">
+            <img src="assets/img/portfolio-ai-bot.png" alt="Bot de Atendimento com IA">
+            <div class="portfolio-overlay"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="portfolio-tag">IA</span>
+              <span class="portfolio-tag">NLP</span>
+              <span class="portfolio-tag">WhatsApp</span>
+            </div>
+            <h3 class="text-xl font-bold mb-2">AtendBot — Agente Virtual</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Chatbot com IA integrado ao WhatsApp e redes sociais. Atendimento 24/7 com compreensão de linguagem
+              natural, qualificação de leads e transferência para humanos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Projeto 3: Automação Industrial -->
+        <div class="portfolio-card animate-on-scroll delay-300">
+          <div class="relative overflow-hidden">
+            <img src="assets/img/portfolio-automation.png" alt="Sistema de Automação Industrial">
+            <div class="portfolio-overlay"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="portfolio-tag">IoT</span>
+              <span class="portfolio-tag">SCADA</span>
+              <span class="portfolio-tag">Automação</span>
+            </div>
+            <h3 class="text-xl font-bold mb-2">AutoLine — Controle Industrial</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Sistema SCADA inteligente para monitoramento e controle de linhas de produção industrial, com sensores
+              IoT, alertas em tempo real e dashboards preditivos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Projeto 4: ERP / Gestão -->
+        <div class="portfolio-card animate-on-scroll delay-400">
+          <div class="relative overflow-hidden">
+            <img src="assets/img/portfolio-erp.png" alt="Sistema ERP de Gestão">
+            <div class="portfolio-overlay"></div>
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="portfolio-tag">ERP</span>
+              <span class="portfolio-tag">Dashboard</span>
+              <span class="portfolio-tag">BI</span>
+            </div>
+            <h3 class="text-xl font-bold mb-2">FluxERP — Sistema de Gestão</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              ERP completo com módulos de estoque, financeiro, RH e produção. Integração com business intelligence para
+              relatórios e insights em tempo real.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ============================
+       SOBRE — Sobre a Empresa
+       ============================ -->
+  <section id="sobre" class="py-24 relative">
+    <div class="dot-pattern"></div>
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Coluna de texto -->
+        <div>
+          <div class="section-tag animate-on-scroll">
+            <span class="tag-dot"></span>
+            Quem somos
+          </div>
+
+          <h2 class="text-3xl md:text-4xl font-bold mb-6 animate-on-scroll delay-100">
+            Sobre a <span class="gradient-text">Infinity Tech</span>
+          </h2>
+
+          <p class="text-slate-400 mb-6 leading-relaxed animate-on-scroll delay-200">
+            A Infinity Tech e Software é uma software house focada em inovação e excelência tecnológica. Combinamos
+            Inteligência Artificial, automação e desenvolvimento sob medida para criar soluções que transformam a forma
+            como empresas operam.
+          </p>
+
+          <!-- Missão, Visão, Valores -->
+          <div class="space-y-5 animate-on-scroll delay-300">
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-lg bg-accent-purple/15 flex items-center justify-center flex-shrink-0 mt-1">
+                <i data-lucide="target" class="w-5 h-5 text-accent-purple"></i>
+              </div>
+              <div>
+                <!-- ALTERE: Missão -->
+                <h4 class="font-bold text-white mb-1">Missão</h4>
+                <p class="text-sm text-slate-400">Democratizar o acesso à tecnologia avançada, entregando soluções
+                  inteligentes que geram impacto real nos negócios dos nossos clientes.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-lg bg-accent-blue/15 flex items-center justify-center flex-shrink-0 mt-1">
+                <i data-lucide="eye" class="w-5 h-5 text-accent-blue"></i>
+              </div>
+              <div>
+                <!-- ALTERE: Visão -->
+                <h4 class="font-bold text-white mb-1">Visão</h4>
+                <p class="text-sm text-slate-400">Ser referência nacional em soluções de IA e automação, reconhecida
+                  pela excelência técnica e compromisso com a inovação.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-lg bg-accent-cyan/15 flex items-center justify-center flex-shrink-0 mt-1">
+                <i data-lucide="sparkles" class="w-5 h-5 text-accent-cyan"></i>
+              </div>
+              <div>
+                <!-- ALTERE: Diferenciais -->
+                <h4 class="font-bold text-white mb-1">Diferenciais</h4>
+                <p class="text-sm text-slate-400">Equipe especializada, metodologia ágil, suporte contínuo e foco total
+                  em resultados mensuráveis para nossos clientes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna de contadores -->
+        <div class="animate-on-scroll delay-400 from-right">
+          <div class="bg-dark-700 rounded-2xl border border-white/5 p-8">
+            <div class="grid grid-cols-2 gap-6">
+              <div class="about-counter">
+                <div class="counter-number gradient-text" data-counter="50" data-suffix="+">0</div>
+                <div class="counter-label">Projetos Entregues</div>
+              </div>
+              <div class="about-counter">
+                <div class="counter-number gradient-text" data-counter="30" data-suffix="+">0</div>
+                <div class="counter-label">Clientes Ativos</div>
+              </div>
+              <div class="about-counter">
+                <div class="counter-number gradient-text" data-counter="5" data-suffix="+">0</div>
+                <div class="counter-label">Anos de Experiência</div>
+              </div>
+              <div class="about-counter">
+                <div class="counter-number gradient-text" data-counter="99" data-suffix="%">0</div>
+                <div class="counter-label">Satisfação</div>
+              </div>
+            </div>
+
+            <!-- Tecnologias -->
+            <div class="mt-8 pt-6 border-t border-white/5">
+              <p class="text-xs text-slate-500 uppercase tracking-widest font-semibold mb-4">Tecnologias</p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Python</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Angular</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Java</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Go</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Flutter</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Node.js</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">React</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">TensorFlow</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">AWS</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">PostgreSQL</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Oracle</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">Docker</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg bg-dark-600 text-xs font-medium text-slate-400 border border-white/5">LangChain</span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ============================
+       CONTATO — Formulário e WhatsApp
+       ============================ -->
+  <section id="contato" class="py-24 bg-dark-800 relative">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+      <!-- Cabeçalho -->
+      <div class="text-center mb-16">
+        <div class="section-tag mx-auto animate-on-scroll">
+          <span class="tag-dot"></span>
+          Contato
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 animate-on-scroll delay-100">
+          Fale <span class="gradient-text">Conosco</span>
+        </h2>
+        <p class="text-slate-400 max-w-2xl mx-auto animate-on-scroll delay-200">
+          Tem um projeto em mente? Entre em contato e vamos transformar a sua ideia em realidade.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-12">
+        <!-- Formulário (3 colunas) -->
+        <div class="lg:col-span-3 animate-on-scroll delay-200">
+          <form id="contact-form" class="space-y-5">
+            <div class="grid md:grid-cols-2 gap-5">
+              <div>
+                <label for="form-name" class="block text-sm font-medium text-slate-300 mb-2">Nome Completo</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Seu nome">
+              </div>
+              <div>
+                <label for="form-email" class="block text-sm font-medium text-slate-300 mb-2">E-mail</label>
+                <input type="email" id="form-email" class="form-input" placeholder="seu@email.com">
+              </div>
+            </div>
+            <div>
+              <label for="form-message" class="block text-sm font-medium text-slate-300 mb-2">Mensagem</label>
+              <textarea id="form-message" rows="5" class="form-input resize-none"
+                placeholder="Descreva seu projeto ou dúvida..."></textarea>
+            </div>
+            <button type="submit"
+              class="btn-primary px-8 py-3.5 rounded-xl text-sm font-semibold text-white w-full md:w-auto inline-flex items-center justify-center gap-2 cursor-pointer border-none">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+
+        <!-- Info de Contato (2 colunas) -->
+        <div class="lg:col-span-2 animate-on-scroll delay-400">
+          <div class="bg-dark-700 rounded-2xl border border-white/5 p-8 space-y-6">
+            <h3 class="text-lg font-bold mb-4">Informações de Contato</h3>
+
+            <!-- ALTERE: Email de contato -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-purple/15 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="mail" class="w-5 h-5 text-accent-purple"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">E-mail</p>
+                <p class="text-sm text-slate-400">contato@infinityts.com.br</p>
+              </div>
+            </div>
+
+            <!-- ALTERE: Telefone / WhatsApp -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-green-500/15 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="phone" class="w-5 h-5 text-green-400"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">WhatsApp</p>
+                <p class="text-sm text-slate-400">(65) 99349-2527</p>
+              </div>
+            </div>
+
+            <!-- ALTERE: Localização -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-blue/15 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5 text-accent-blue"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">Localização</p>
+                <p class="text-sm text-slate-400">Cuiabá, MT — Brasil</p>
+              </div>
+            </div>
+
+            <!-- ALTERE: Horário de Funcionamento -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-cyan/15 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="clock" class="w-5 h-5 text-accent-cyan"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">Horário</p>
+                <p class="text-sm text-slate-400">Seg–Sex: 08h às 18h</p>
+              </div>
+            </div>
+
+            <!-- Botão WhatsApp -->
+            <!-- ALTERE: Número do WhatsApp (formato: 5511999999999) -->
+            <a href="https://wa.me/5565993492527?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20Infinity%20Tech."
+              target="_blank" rel="noopener noreferrer"
+              class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-green-600 hover:bg-green-500 text-white text-sm font-semibold transition-all duration-300 no-underline">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Conversar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER — Rodapé Profissional
+       ALTERE: Links, textos e redes sociais
+       ============================ -->
+  <footer class="footer-gradient pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <!-- Logo e descrição -->
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="Logo2.PNG" alt="Infinity Tech Logo" class="h-10 w-auto">
+            <div>
+              <span class="text-lg font-bold text-white leading-none">Infinity</span>
+              <span class="block text-xs text-slate-500 font-medium tracking-wider">TECH & SOFTWARE</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-500 leading-relaxed mb-6">
+            Transformamos negócios com tecnologia de ponta, IA e automação inteligente.
+          </p>
+          <!-- Redes Sociais -->
+          <div class="flex gap-3">
+            <a href="#"
+              class="w-9 h-9 rounded-lg bg-dark-600 border border-white/5 flex items-center justify-center text-slate-400 hover:text-accent-purple hover:border-accent-purple/30 transition-all"
+              aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg bg-dark-600 border border-white/5 flex items-center justify-center text-slate-400 hover:text-accent-purple hover:border-accent-purple/30 transition-all"
+              aria-label="LinkedIn">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg bg-dark-600 border border-white/5 flex items-center justify-center text-slate-400 hover:text-accent-purple hover:border-accent-purple/30 transition-all"
+              aria-label="GitHub">
+              <i data-lucide="github" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-widest mb-4">Navegação</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#home" class="footer-link text-sm">Home</a></li>
+            <li><a href="#servicos" class="footer-link text-sm">Serviços</a></li>
+            <li><a href="#portfolio" class="footer-link text-sm">Portfólio</a></li>
+            <li><a href="#sobre" class="footer-link text-sm">Sobre</a></li>
+            <li><a href="#contato" class="footer-link text-sm">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Serviços -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-widest mb-4">Serviços</h4>
+          <ul class="space-y-2.5">
+            <li><span class="text-sm text-slate-500">Automação de Processos</span></li>
+            <li><span class="text-sm text-slate-500">Sistemas Web</span></li>
+            <li><span class="text-sm text-slate-500">Integrações e APIs</span></li>
+            <li><span class="text-sm text-slate-500">Bots de IA</span></li>
+            <li><span class="text-sm text-slate-500">Consultoria Tech</span></li>
+          </ul>
+        </div>
+
+        <!-- Contato Rápido -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-widest mb-4">Contato</h4>
+          <ul class="space-y-2.5">
+            <!-- ALTERE: Dados de contato -->
+            <li class="flex items-center gap-2 text-sm text-slate-500">
+              <i data-lucide="mail" class="w-4 h-4 text-slate-600"></i>
+              contato@infinityts.com.br
+            </li>
+            <li class="flex items-center gap-2 text-sm text-slate-500">
+              <i data-lucide="phone" class="w-4 h-4 text-slate-600"></i>
+              (65) 99349-2527
+            </li>
+            <li class="flex items-center gap-2 text-sm text-slate-500">
+              <i data-lucide="map-pin" class="w-4 h-4 text-slate-600"></i>
+              Cuiabá, MT
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-white/5 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-slate-600">
+            © <span id="current-year"></span> Infinity Tech e Software. Todos os direitos reservados.
+          </p>
+          <p class="text-xs text-slate-600">
+            Desenvolvido com <span class="text-accent-purple">♥</span> pela Infinity Tech
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ALTERE: Número do WhatsApp
+       ============================ -->
+  <a href="https://wa.me/5565993492527?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20Infinity%20Tech."
+    target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <!-- Inicializa ícones Lucide -->
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>
